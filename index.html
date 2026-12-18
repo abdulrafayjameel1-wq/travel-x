@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelX - Explore The World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h2 class="logo">Travel<span>X</span></h2>
+
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">EXPLORE THE WORLD WITH US</p>
+
+            <h1>Discover Your Next <span>Adventure</span></h1>
+
+            <p>
+                Travel to beautiful destinations, explore new cultures
+                and create unforgettable memories with TravelX.
+            </p>
+
+            <a href="#packages" class="btn">Explore Tours</a>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations">
+        <div class="section-title">
+            <p>EXPLORE PLACES</p>
+            <h2>Popular Destinations</h2>
+        </div>
+
+        <div class="destination-container">
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Switzerland">
+                <h3>Switzerland</h3>
+                <p>Beautiful mountains and nature</p>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600" alt="Bali">
+                <h3>Bali, Indonesia</h3>
+                <p>Enjoy tropical beaches and resorts</p>
+            </div>
+
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=600" alt="Paris">
+                <h3>Paris, France</h3>
+                <p>Experience the city of love</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="packages" id="packages">
+
+        <div class="section-title">
+            <p>CHOOSE YOUR TRIP</p>
+            <h2>Best Tour Packages</h2>
+        </div>
+
+        <div class="package-container">
+
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600" alt="Mountain tour">
+                <div class="package-info">
+                    <h3>Mountain Adventure</h3>
+                    <p>5 Days / 4 Nights</p>
+                    <h2>$450 <small>/ person</small></h2>
+                    <button class="btn book-btn" data-tour="Mountain Adventure">Book Now</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Beach tour">
+                <div class="package-info">
+                    <h3>Beach Paradise</h3>
+                    <p>4 Days / 3 Nights</p>
+                    <h2>$350 <small>/ person</small></h2>
+                    <button class="btn book-btn" data-tour="Beach Paradise">Book Now</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai tour">
+                <div class="package-info">
+                    <h3>Dubai City Tour</h3>
+                    <p>6 Days / 5 Nights</p>
+                    <h2>$600 <small>/ person</small></h2>
+                    <button class="btn book-btn" data-tour="Dubai City Tour">Book Now</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=700" alt="Travel adventure">
+        </div>
+
+        <div class="about-content">
+            <p>ABOUT OUR AGENCY</p>
+            <h2>Making Your Travel Dreams Come True</h2>
+
+            <p>
+                TravelX is a travel agency dedicated to providing
+                amazing travel experiences. We help people discover
+                beautiful places and enjoy comfortable journeys.
+            </p>
+
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <p>LET'S PLAN YOUR TRIP</p>
+            <h2>Book Your Adventure</h2>
+        </div>
+
+        <form id="bookingForm">
+
+            <input type="text" id="name"
+                placeholder="Your Full Name" required>
+
+            <input type="email" id="email"
+                placeholder="Your Email Address" required>
+
+            <select id="destination" required>
+                <option value="">Select Destination</option>
+                <option>Switzerland</option>
+                <option>Bali</option>
+                <option>Paris</option>
+                <option>Dubai</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <input type="number" id="people"
+                placeholder="Number of People" min="1" required>
+
+            <button type="submit" class="btn">Submit Booking</button>
+
+            <p id="successMessage"></p>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Travel<span>X</span></h2>
+        <p>Your Journey, Our Passion.</p>
+        <p>© 2026 TravelX. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
